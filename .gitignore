@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated figures
+*.png
+*.pdf
+
+# Local tooling
+.claude/
